@@ -6,6 +6,12 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
 
 (section, file, github user, progress)
 
+ * Index: `index.po` **reingart** 100%
+
+Ver [PyMOTW 2015](https://github.com/UniversidadDelEste/pymotw) para traducciones realizadas en la versión anterior (`python2`). Esos cambios deberían ser adaptados y aplicados a este repositorio.
+
+**NOTA:** Solo traducir en este repositorio para `python3`
+
 ## Sistemas Operativos:
  * os — Portable access to operating system specific features: `os/index.po`
  * os.path — Platform-independent Manipulation of Filenames: `os.path/index.po`
