@@ -6,6 +6,38 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
 
 (section, file, github user, progress)
 
+## Sistemas Operativos:
+ * os — Portable access to operating system specific features: `os/index.po`
+ * os.path — Platform-independent Manipulation of Filenames: `os.path/index.po`
+ * subprocess — Spawning Additional Processes: `subprocess/index.po`
+ * signal — Asynchronous System Events: `signal/index.po`
+ * threading — Manage Concurrent Operations Within a Process: `threading/index.po`
+ * mmap — Memory-map Files: `mmap/index.po`
+
+## Redes de computadoras:
+ * socket — Network Communication: `socket/index.po`
+ * select — Wait for I/O Efficiently: `select/index.po`
+ * socketserver — Creating Network Servers: `socketserver/index.po`
+ * http.server — Base Classes for Implementing Web Servers: `http.server/index.po`
+ * smtplib — Simple Mail Transfer Protocol Client: `smtplib/index.po`
+ * smtpd — Sample Mail Servers: `smtpd/index.po`
+
+## Programación I:
+ * time — Clock Time: `time/index.po`
+ * datetime — Date and Time Value Manipulation: `datetime/index.po`
+ * decimal — Fixed and Floating Point Math: `decimal/index.po`
+ * math — Mathematical Functions: `math/index.po`
+ * random — Pseudorandom Number Generators: `random/index.po`
+
+## Programación II:
+ * locale — Cultural Localization API: `locale/index.po`
+ * gettext — Message Catalogs: `gettext/index.po`
+ * io — Text, Binary, and Raw Stream I/O Tools: `io/index.po`
+ * doctest — Testing Through Documentation: `doctest/index.po`
+ * unittest — Automated Testing Framework: `unittest/index.po`
+
+## Otros:
+
  * Text: `text.po`
  * string — Text Constants and Templates: `string/index.po`
  * textwrap — Formatting Text Paragraphs: `textwrap/index.po`
@@ -28,17 +60,11 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
  * operator — Functional Interface to Built-in Operators: `operator/index.po`
  * contextlib — Context Manager Utilities: `contextlib/index.po`
  * Dates and Times: `dates.po`
- * time — Clock Time: `time/index.po`
- * datetime — Date and Time Value Manipulation: `datetime/index.po`
  * calendar — Work with Dates: `calendar/index.po`
  * Mathematics: `numeric.po`
- * decimal — Fixed and Floating Point Math: `decimal/index.po`
  * fractions — Rational Numbers: `fractions/index.po`
- * random — Pseudorandom Number Generators: `random/index.po`
- * math — Mathematical Functions: `math/index.po`
  * statistics — Statistical Calculations: `statistics/index.po`
  * The File System: `file_access.po`
- * os.path — Platform-independent Manipulation of Filenames: `os.path/index.po`
  * pathlib — Filesystem Paths as Objects: `pathlib/index.po`
  * glob — Filename Pattern Matching: `glob/index.po`
  * fnmatch — Unix-style Glob Pattern Matching: `fnmatch/index.po`
@@ -46,9 +72,7 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
  * tempfile — Temporary File System Objects: `tempfile/index.po`
  * shutil — High-level File Operations: `shutil/index.po`
  * filecmp — Compare Files: `filecmp/index.po`
- * mmap — Memory-map Files: `mmap/index.po`
  * codecs — String Encoding and Decoding: `codecs/index.po`
- * io — Text, Binary, and Raw Stream I/O Tools: `io/index.po`
  * Data Persistence and Exchange: `persistence.po`
  * pickle — Object Serialization: `pickle/index.po`
  * shelve — Persistent Storage of Objects: `shelve/index.po`
@@ -66,24 +90,17 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
  * hashlib — Cryptographic Hashing: `hashlib/index.po`
  * hmac — Cryptographic Message Signing and Verification: `hmac/index.po`
  * Concurrency with Processes, Threads, and Coroutines: `concurrency.po`
- * subprocess — Spawning Additional Processes: `subprocess/index.po`
- * signal — Asynchronous System Events: `signal/index.po`
- * threading — Manage Concurrent Operations Within a Process: `threading/index.po`
  * multiprocessing — Manage Processes Like Threads: `multiprocessing/index.po`
  * asyncio — Asynchronous I/O, event loop, and concurrency tools: `asyncio/index.po`
  * concurrent.futures — Manage Pools of Concurrent Tasks: `concurrent.futures/index.po`
  * Networking: `networking.po`
  * ipaddress — Internet Addresses: `ipaddress/index.po`
- * socket — Network Communication: `socket/index.po`
  * selectors — I/O Multiplexing Abstractions: `selectors/index.po`
- * select — Wait for I/O Efficiently: `select/index.po`
- * socketserver — Creating Network Servers: `socketserver/index.po`
  * The Internet: `internet_protocols.po`
  * urllib.parse — Split URLs into Components: `urllib.parse/index.po`
  * urllib.request — Network Resource Access: `urllib.request/index.po`
  * urllib.robotparser — Internet Spider Access Control: `urllib.robotparser/index.po`
  * base64 — Encode Binary Data with ASCII: `base64/index.po`
- * http.server — Base Classes for Implementing Web Servers: `http.server/index.po`
  * http.cookies — HTTP Cookies: `http.cookies/index.po`
  * webbrowser — Displays web pages: `webbrowser/index.po`
  * uuid — Universally Unique Identifiers: `uuid/index.po`
@@ -91,8 +108,6 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
  * xmlrpc.client — Client Library for XML-RPC: `xmlrpc.client/index.po`
  * xmlrpc.server — An XML-RPC server: `xmlrpc.server/index.po`
  * Email: `email.po`
- * smtplib — Simple Mail Transfer Protocol Client: `smtplib/index.po`
- * smtpd — Sample Mail Servers: `smtpd/index.po`
  * mailbox — Manipulate Email Archives: `mailbox/index.po`
  * imaplib — IMAP4 Client Library: `imaplib/index.po`
  * Application Building Blocks: `frameworks.po`
@@ -108,12 +123,8 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
  * atexit — Program Shutdown Callbacks: `atexit/index.po`
  * sched — Timed Event Scheduler: `sched/index.po`
  * Internationalization and Localization: `i18n.po`
- * gettext — Message Catalogs: `gettext/index.po`
- * locale — Cultural Localization API: `locale/index.po`
  * Developer Tools: `dev_tools.po`
  * pydoc — Online Help for Modules: `pydoc/index.po`
- * doctest — Testing Through Documentation: `doctest/index.po`
- * unittest — Automated Testing Framework: `unittest/index.po`
  * trace — Follow Program Flow: `trace/index.po`
  * traceback — Exceptions and Stack Traces: `traceback/index.po`
  * cgitb — Detailed Traceback Reports: `cgitb/index.po`
@@ -128,7 +139,6 @@ To translate, use `poedit locale/es/LC_MESSAGES/...` (replace ... with the prope
  * Runtime Features: `runtime_services.po`
  * site — Site-wide Configuration: `site/index.po`
  * sys — System-specific Configuration: `sys/index.po`
- * os — Portable access to operating system specific features: `os/index.po`
  * platform — System Version Information: `platform/index.po`
  * resource — System Resource Management: `resource/index.po`
  * gc — Garbage Collector: `gc/index.po`
